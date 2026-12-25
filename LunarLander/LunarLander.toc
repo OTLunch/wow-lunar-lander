@@ -1,0 +1,9 @@
+## Interface: 16001
+## Title: Lunar Lander
+## Notes: Land a rocket on the Moon while you fly. Type /lander to play.
+## Author: O.T.Lunch
+
+## Version: 1.4
+## SavedVariables: LunarLanderDB
+
+LunarLander.lua
